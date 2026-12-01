@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="415652C3-89BB-B501-49E5-962569C8ACA0" containerWithKeyObject="47941A6E-1018-A1E4-49AF-098FA2C9F45C" localFKIndex="44CC7FD9-8E47-89DC-7AAD-8BD430D9B3EC" name="Transaksi_Pelanggan_FK">
+<createdBy>FARHAN EKA YUDHA</createdBy>
+<createdTime>2025-10-26 14:50:07 UTC</createdTime>
+<generatorID>D2E76FF9-2F11-86A9-2124-5B3264743E8F</generatorID>
+<ownerDesignName>proyek_basdat</ownerDesignName>
+<referredTableLongName>Pelanggan</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>44738CAF-0086-6773-17AF-80191DAF2238</referredTableID>
+<keyObject>0815E4BA-7290-3F10-2014-F5D0463969F3</keyObject>
+<referredKeyID>0815E4BA-7290-3F10-2014-F5D0463969F3</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>id_pelanggan</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

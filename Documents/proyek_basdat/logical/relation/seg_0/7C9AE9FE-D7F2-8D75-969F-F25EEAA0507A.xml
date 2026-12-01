@@ -1,0 +1,22 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Produk Pemasok FK" directorySegmentName="seg_0" id="7C9AE9FE-D7F2-8D75-969F-F25EEAA0507A">
+<createdBy>FARHAN EKA YUDHA</createdBy>
+<createdTime>2025-10-12 11:28:30 UTC</createdTime>
+<ownerDesignName>proyek_basdat</ownerDesignName>
+<engineerTo>
+<item key="36082E42-5040-6924-BA9B-E3F34AAB85FF" value="true"/>
+</engineerTo>
+<sourcePk>971F61D4-5E77-2964-B011-CF363C217AC8</sourcePk>
+<targetPk>D3D86615-2083-F135-B649-25436BFB2F15</targetPk>
+<identifying>false</identifying>
+<nameOnSource>Dikirim</nameOnSource>
+<nameOnTarget>Mengirimm</nameOnTarget>
+<optionalSource>false</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>B1A9D18F-3820-A759-7FE4-FEE20E70DAFA</sourceEntity>
+<targetCardinalityString>1</targetCardinalityString>
+<targetEntity>281CD7D6-46B1-C049-122E-0A92355FD380</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

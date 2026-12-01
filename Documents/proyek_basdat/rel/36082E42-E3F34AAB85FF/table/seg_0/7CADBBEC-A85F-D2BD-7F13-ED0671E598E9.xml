@@ -1,0 +1,106 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="7CADBBEC-A85F-D2BD-7F13-ED0671E598E9" name="Detail_Transaksi">
+<createdBy>FARHAN EKA YUDHA</createdBy>
+<createdTime>2026-04-29 06:26:48 UTC</createdTime>
+<generatorID>2C96E475-4344-2F0E-424D-A1AE799E9E3F</generatorID>
+<ownerDesignName>proyek_basdat</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="jumlah" id="AEB3E250-03A9-B92A-DE6D-B643DAA4A142">
+<createdBy>FARHAN EKA YUDHA</createdBy>
+<createdTime>2026-04-29 06:26:48 UTC</createdTime>
+<generatorID>68FC276C-2E54-A732-1901-588B6E40D9F1</generatorID>
+<ownerDesignName>proyek_basdat</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="subtotal" id="F21E97CA-6776-3F7E-9AEE-BF416FB65AC0">
+<createdBy>FARHAN EKA YUDHA</createdBy>
+<createdTime>2026-04-29 06:26:48 UTC</createdTime>
+<generatorID>C4699939-0F74-C1E5-8D25-442483FE852E</generatorID>
+<ownerDesignName>proyek_basdat</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>12</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,12,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Produk_kode_produk" id="5D2AAACE-2355-F546-F2B5-365E6EA90CE3">
+<createdBy>FARHAN EKA YUDHA</createdBy>
+<createdTime>2026-04-29 06:26:48 UTC</createdTime>
+<generatorID>06DF8630-599D-3574-D7D3-DD02914F4D37</generatorID>
+<ownerDesignName>proyek_basdat</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="D3BBC557-9C57-8EFA-A146-A19BE62238BF" referredColumn="8CCE150F-7052-563A-B5C5-BCCC4A861E02"/>
+</associations>
+</Column>
+<Column name="Transaksi_id_transaksi" id="05531B95-B152-A9CE-D6D8-53DC7728EC2D">
+<createdBy>FARHAN EKA YUDHA</createdBy>
+<createdTime>2026-04-29 06:26:48 UTC</createdTime>
+<generatorID>C89347F2-75E2-08F2-D20A-4E9008314DFB</generatorID>
+<ownerDesignName>proyek_basdat</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="81A214B5-7B3A-334F-F022-756611776648" referredColumn="F91EE3ED-EED4-131E-FE9D-8B55A7FE7F0E"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="CD76E2BF-0461-1AAE-7188-1B0C7274D1F8" name="Detail_Transaksi_PK">
+<createdBy>FARHAN EKA YUDHA</createdBy>
+<createdTime>2026-04-29 06:26:48 UTC</createdTime>
+<generatorID>2A692B87-2008-29EC-C884-70B6F8F695BA</generatorID>
+<ownerDesignName>proyek_basdat</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="5D2AAACE-2355-F546-F2B5-365E6EA90CE3"/>
+<colUsage columnID="05531B95-B152-A9CE-D6D8-53DC7728EC2D"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="AC85C85A-8A02-D9DA-70A6-EADDAC49F667" name="Detail_Transaksi_Produk_FK">
+<createdBy>FARHAN EKA YUDHA</createdBy>
+<createdTime>2026-04-29 06:26:48 UTC</createdTime>
+<generatorID>73D46F03-6B82-916E-06A7-8D07ADFE5525</generatorID>
+<ownerDesignName>proyek_basdat</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="5D2AAACE-2355-F546-F2B5-365E6EA90CE3"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="E8465B36-2222-5A58-D117-CA247D183DAC" name="Detail_Transaksi_Transaksi_FK">
+<createdBy>FARHAN EKA YUDHA</createdBy>
+<createdTime>2026-04-29 06:26:48 UTC</createdTime>
+<generatorID>CAC2E3BB-4BDA-574F-3800-BB96B3B43F76</generatorID>
+<ownerDesignName>proyek_basdat</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="05531B95-B152-A9CE-D6D8-53DC7728EC2D"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

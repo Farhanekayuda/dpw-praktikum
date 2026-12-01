@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="F673A4C7-FC5F-F616-2674-7EAF45DF4778" containerWithKeyObject="47941A6E-1018-A1E4-49AF-098FA2C9F45C" localFKIndex="C7352F84-E737-8978-5DC2-32060F323687" name="Transaksi_Karyawan_FK">
+<createdBy>FARHAN EKA YUDHA</createdBy>
+<createdTime>2025-10-12 14:19:03 UTC</createdTime>
+<generatorID>BFC97A31-FCD2-D68C-51CA-93056D190E27</generatorID>
+<ownerDesignName>proyek_basdat</ownerDesignName>
+<referredTableLongName>Karyawan</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>2D57B1A6-16D8-B926-8B87-54E23F7B4DD4</referredTableID>
+<keyObject>2F7E773D-0981-32F7-CC09-E1F121EA46C1</keyObject>
+<referredKeyID>2F7E773D-0981-32F7-CC09-E1F121EA46C1</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>id_karyawan</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

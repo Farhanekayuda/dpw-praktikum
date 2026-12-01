@@ -1,0 +1,88 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="2D57B1A6-16D8-B926-8B87-54E23F7B4DD4" name="Karyawan">
+<createdBy>FARHAN EKA YUDHA</createdBy>
+<createdTime>2025-10-12 11:38:04 UTC</createdTime>
+<generatorID>9CA40B50-CFEE-7E6C-E22C-8F67CF54CE3D</generatorID>
+<ownerDesignName>proyek_basdat</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_karyawan" id="534EA414-36C4-F83F-24EC-C21CD6624731">
+<createdBy>FARHAN EKA YUDHA</createdBy>
+<createdTime>2025-10-12 11:38:04 UTC</createdTime>
+<generatorID>4D7FC60A-AEFC-0832-CA95-E05264D511A1</generatorID>
+<ownerDesignName>proyek_basdat</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nama_karyawan" id="5E39EB0F-7B87-D573-A454-537DE98C819B">
+<createdBy>FARHAN EKA YUDHA</createdBy>
+<createdTime>2025-10-12 11:38:04 UTC</createdTime>
+<generatorID>8A747D8E-CE63-2D06-AA3A-4D780E9460FB</generatorID>
+<ownerDesignName>proyek_basdat</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100</dataTypeSize>
+<ownDataTypeParameters>100,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="posisi" id="343D40F9-2ECB-C49E-A508-2CB31D2F982E">
+<createdBy>FARHAN EKA YUDHA</createdBy>
+<createdTime>2025-10-12 11:38:04 UTC</createdTime>
+<generatorID>EC8B1413-FE44-E685-0D55-FED7DD3EC716</generatorID>
+<ownerDesignName>proyek_basdat</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="kontak" id="D1FDEAEA-254D-0683-8DA4-4557DF464A44">
+<createdBy>FARHAN EKA YUDHA</createdBy>
+<createdTime>2025-10-12 11:38:04 UTC</createdTime>
+<generatorID>622C742D-8D20-A472-3689-49FC63DA8AD4</generatorID>
+<ownerDesignName>proyek_basdat</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="salary" id="7F41EA39-0B4B-A558-2D3F-EC77D0C23B2B">
+<createdBy>FARHAN EKA YUDHA</createdBy>
+<createdTime>2026-04-29 06:26:48 UTC</createdTime>
+<generatorID>1DD0F6FE-5164-D381-441C-CF8E4B6CF3F7</generatorID>
+<ownerDesignName>proyek_basdat</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>12</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,12,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="2F7E773D-0981-32F7-CC09-E1F121EA46C1" name="Karyawan_PK">
+<createdBy>FARHAN EKA YUDHA</createdBy>
+<createdTime>2025-10-12 11:38:04 UTC</createdTime>
+<generatorID>3281F018-4BC4-D2EC-262E-52816AE9F1DE</generatorID>
+<ownerDesignName>proyek_basdat</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="534EA414-36C4-F83F-24EC-C21CD6624731"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

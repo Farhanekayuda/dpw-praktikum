@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Transaksi Pelanggan FK" directorySegmentName="seg_0" id="D2E76FF9-2F11-86A9-2124-5B3264743E8F">
+<createdBy>FARHAN EKA YUDHA</createdBy>
+<createdTime>2025-10-26 12:15:16 UTC</createdTime>
+<ownerDesignName>proyek_basdat</ownerDesignName>
+<engineerTo>
+<item key="36082E42-5040-6924-BA9B-E3F34AAB85FF" value="true"/>
+</engineerTo>
+<sourcePk>682D4B52-7640-086F-B1C2-3D139676724E</sourcePk>
+<identifying>false</identifying>
+<nameOnSource>Melakukan</nameOnSource>
+<nameOnTarget>Dilakukan</nameOnTarget>
+<optionalSource>false</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>B88212C5-7714-3851-BDB6-2ACB09B72CB1</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>77F0BF7E-7DF5-4920-9442-62C7C646D1AA</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>
